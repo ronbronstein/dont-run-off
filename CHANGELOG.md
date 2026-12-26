@@ -4,7 +4,7 @@
 
 ### New: `lets-new-project`
 
-Run it inside a new Claude Code project (claude.ai/code Projects). It reads the live docs, looks at what exists, and interviews you. Then it shows one plan with the full project instructions, and waits for your yes. After that it sets the project up and tests it in a new thread. It holds no list of app features, because the app changes often.
+Run it inside a new Claude Code project (claude.ai/code Projects). It reads the live docs, looks at what exists, and interviews you. Then it shows one plan with the full project instructions, and waits for your yes. After that it sets the project up and tests it in a new thread. It holds no full list of app features, because the app changes often. It knows that a thread cannot save the project instructions, start a test thread, or message another project, so it hands those steps to the project's main chat. It asks what a repo is for before it suggests removing it.
 
 ### The catalog is now `ronbronstein`
 
