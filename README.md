@@ -193,6 +193,7 @@ Every move starts with `lets-`. Type `/lets` in Claude Code to see them all.
 | **Check** | `lets-explain` | A change landed and you want to understand it |
 | | `lets-check` | Something does not fire, or you want to audit your setup. It starts with `/doctor`. |
 | **Set up** | `lets-set-up` | You install or upgrade |
+| | `lets-new-project` | You made a new project in Claude Code, and it needs instructions, repos, and a test |
 | | `lets-track` | Anything about tasks, in the task tool you already use |
 | | `lets-statusline` | You want a status line that shows git state, context, and usage limits. Only you can start it. It needs Python 3. |
 

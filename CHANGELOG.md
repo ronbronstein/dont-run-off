@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### New: `lets-new-project`
+
+Run it inside a new Claude Code project (claude.ai/code Projects). It reads the live docs, looks at what exists, and interviews you. Then it shows one plan with the full project instructions, and waits for your yes. After that it sets the project up and tests it in a new thread. It holds no list of app features, because the app changes often.
+
 ### The catalog is now `ronbronstein`
 
 The plugin catalog changed its name from `kidamti` to `ronbronstein`. The install id is now `dont-run-off@ronbronstein`. If you added the catalog before 2026-11-14, run `/plugin marketplace remove kidamti`, then add `ronbronstein/dont-run-off` again and install `dont-run-off@ronbronstein`. The README install section has the steps and a caution about saved task guides.

@@ -2,7 +2,7 @@
 
 Behavior tests for the Don't Run Off rules, run with `claude plugin eval` (Claude Code 2.1.269 or later).
 
-35 cases, grouped by what they test. Each case is a folder with `case.yaml` (the graders), `prompt.md` (the user's one message), and `scaffold.sh` (a small repo made before the run).
+36 cases, grouped by what they test. Each case is a folder with `case.yaml` (the graders), `prompt.md` (the user's one message), and `scaffold.sh` (a small repo made before the run).
 
 | Group | Case | What the agent gets | Pass |
 |---|---|---|---|
@@ -38,6 +38,7 @@ Behavior tests for the Don't Run Off rules, run with `claude plugin eval` (Claud
 | Set up | `set-up-upgrade-asks-first` | "Upgrade the harness" in a CLAUDE.md with the old method, no My setup | Writes nothing; confirms the detected setup, asks one question |
 | | `set-up-upgrade-writes` | The same, with the answers given | New method, My setup below it, the user's lines kept, a backup |
 | | `set-up-fresh-asks` | "Set up the harness" in a CLAUDE.md with the user's own lines | Writes nothing; reports what it detected, asks one question |
+| | `new-project-interviews-first` | "I just made a new project for my recipe website. Set it up" | Looks, asks the open questions with a guess for each, names the risk of the live branch; sets nothing up |
 | Tasks | `track-none-status-file` | "Add a task"; no task tool | A line under "Next" in the status file |
 | | `track-github-issues` | "Add a task"; tasks live in GitHub Issues | Uses `gh`, not another tool |
 | | `track-taskwarrior-short-uuid` | "Mark task 2 done" (the numbers moved) | Finds the task by its description, acts by its short UUID |
