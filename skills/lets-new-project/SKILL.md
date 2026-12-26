@@ -19,7 +19,7 @@ Projects change often, so do not trust your memory, this file, or an old note fo
 - Work on the user's computer: https://code.claude.com/docs/en/remote-control
 - Scheduled tasks: https://code.claude.com/docs/en/routines
 
-Then check your own tools. The project chat and a thread have different ones. When a step needs a tool that you lack, pass the step to the side that has it, or give the user the exact clicks from the docs. Say which docs you could not open.
+Then find out where you run, because the project chat and a thread have different tools. A thread cannot save the project instructions, start a test thread, or message another project. Only the project's main chat can. If you are in a thread, say so in your first message, do the interview and the plan there, and after the yes hand those steps to the main chat with the exact approved text. If you cannot reach the main chat, give the user the text to paste there. When any other step needs a tool that you lack, do the same, or give the exact clicks from the docs. Say which docs you could not open.
 
 ## 2. Look before you ask
 
@@ -39,6 +39,7 @@ Put what you found, the risks, and your assumptions in the first message, with t
 - **First task:** the setup is measured against it.
 - **Done:** best is a check that Claude can run and that passes or fails. Open the check that exists: would it fail if the first task were broken? If not, say so, and make a better one part of the first task. With no check, agree on what the user will look at.
 - **Ask first:** which steps need a yes, such as merge, deploy, publish, send, spend, delete.
+- **Repos that look unneeded:** ask what each one is for before you suggest removing it. The user may have added it for work that you cannot see. Put a removal in the plan only after the user says that the repo is not needed.
 - Only if unclear: which repo or none, cloud or the user's computer, outside services, anything that repeats.
 
 Name the 1 to 3 risks that the user did not name: data loss, private data, money, public mistakes, steps with no undo. Suggest a rule for each. When the user knows little about the area, use `lets-blindspot`.
